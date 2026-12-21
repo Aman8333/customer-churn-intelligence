@@ -80,7 +80,7 @@ Supporting Python runtime packages: `uvicorn` (runs FastAPI), `psycopg2-binary` 
 ## Development Status
 
 - [x] **Phase 1:** Project Setup (structure, environment, dependencies)
-- [ ] **Phase 2:** Exploratory Data Analysis (EDA)
+- [x] **Phase 2:** Exploratory Data Analysis (EDA)
 - [ ] **Phase 3:** SQL & PostgreSQL Analytics
 - [ ] **Phase 4:** Data Preprocessing Pipeline
 - [ ] **Phase 5:** Model Training, Tuning & Evaluation
