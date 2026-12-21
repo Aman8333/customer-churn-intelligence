@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & secrets (never commit real credentials!)
+.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# MLflow local tracking artifacts
+mlruns/
+mlartifacts/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: keep large generated artifacts out of git if needed later
+# Uncomment below if you do not want to commit model binaries
+# models/*.pkl

@@ -1,0 +1,37 @@
+# Data analysis & manipulation
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Machine learning & persistence
+scikit-learn
+joblib
+
+# Explainable AI
+shap
+
+# Experiment tracking
+mlflow
+
+# Backend API (FastAPI + uvicorn ASGI server)
+fastapi
+uvicorn
+
+# Dashboard / frontend + HTTP client to call FastAPI
+streamlit
+requests
+
+# PostgreSQL driver & environment variable loader
+psycopg2-binary
+python-dotenv
+
+# Testing
+pytest
+
+# Notebooks (Jupyter support)
+jupyter
+ipykernel
